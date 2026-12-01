@@ -1,8 +1,8 @@
 # Railway Ticket Booking System — Documentation Index
 
-**Document status:** Draft v0.3 (planning complete; scope locked for MVP — no application code written yet)  
+**Document status:** Draft v0.4 (planning complete; scope locked for MVP; frontend design system added — no application features implemented)  
 **Audience:** Project owner, implementation team, reviewers  
-**Last updated:** 2026-11-29
+**Last updated:** 2026-12-02
 
 > **Scope lock:** Per owner instruction, all unresolved ambiguities and advanced edge cases are **out of MVP scope** and are recorded in [15-deferred-backlog.md](15-deferred-backlog.md). They will be handled in a future version after a new approval.
 
@@ -37,6 +37,7 @@ Deferred topics remain documented as **Phase 2** so the design does not paint us
 | 06 | [06-database-design.md](06-database-design.md) | Collections, indexes, consistency and transaction boundaries |
 | 07 | [07-api-design.md](07-api-design.md) | HTTP contract, errors, idempotency, webhooks |
 | 08 | [08-ui-ux-structure.md](08-ui-ux-structure.md) | Pages, flows, components, accessibility |
+| FS | [frontend-design-system.md](frontend-design-system.md) | Authoritative visual identity, tokens, component library, page-by-page UI specs |
 | 09 | [09-security.md](09-security.md) | Threat model, controls, secure coding rules |
 | 10 | [10-open-decisions.md](10-open-decisions.md) | Decision register; open items moved to deferred backlog |
 | 11 | [11-development-roadmap.md](11-development-roadmap.md) | Small, ordered, reviewable implementation tasks |
