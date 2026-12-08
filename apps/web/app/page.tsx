@@ -1,19 +1,21 @@
-import { Button } from "@/components/ui/button"
+import type { Metadata } from "next"
 
-export default function Page() {
+import { HeroSection } from "@/components/domain/HeroSection"
+import { SiteFooter } from "@/components/layout/SiteFooter"
+
+export const metadata: Metadata = {
+  title: "Book train tickets across Bangladesh",
+  description:
+    "Compare intercity trains, see live seats and pay securely. Hold your seats for 10 minutes and get your e-ticket by email.",
+}
+
+export default function HomePage() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
+    <div className="flex min-h-svh flex-col">
+      <div className="flex-1">
+        <HeroSection />
       </div>
+      <SiteFooter />
     </div>
   )
 }
