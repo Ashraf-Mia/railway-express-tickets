@@ -11,18 +11,18 @@
 
 | Role | Also called | Description |
 |---|---|---|
-| `GUEST` | Visitor | Unauthenticated: browse/search only |
-| `PASSENGER` | **Customer** | Default authenticated user: book, pay, view own tickets, manage own profiles |
-| `OPERATOR` | **Staff** | Manage catalog, services, fares, capacity; view bookings; no role management |
-| `ADMIN` | Administrator | Full operator capability plus role management, configuration, audit review |
+| `guest` | Visitor | Unauthenticated: browse/search only. Not a stored role. |
+| `customer` | **Customer** | Default authenticated user: book, pay, view own tickets, manage own profiles |
+| `operator` | **Staff** | Manage catalog, services, fares, capacity; view bookings; no role management |
+| `admin` | Administrator | Full operator capability plus role management, configuration, audit review |
 
-> Naming note: the requested "Customer / Staff / Admin" map to `PASSENGER` / `OPERATOR` / `ADMIN`. Use the code names in APIs and the human names in the UI.
+> Naming note (D-22): stored and API role codes are lowercase `customer` / `operator` / `admin`. The UI shows **Customer / Staff / Admin**. Uppercase names in older plan text are legacy and must not be persisted.
 
 ## 3.3 Permission matrix
 
 ✅ allowed · 🔒 allowed with audit/reason · ❌ denied
 
-| Capability | GUEST | PASSENGER | OPERATOR | ADMIN |
+| Capability | guest | customer | operator | admin |
 |---|:---:|:---:|:---:|:---:|
 | Browse stations/trains/schedules | ✅ | ✅ | ✅ | ✅ |
 | Search availability/fare | ✅ | ✅ | ✅ | ✅ |

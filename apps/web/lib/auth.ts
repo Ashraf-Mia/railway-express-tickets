@@ -6,6 +6,7 @@ import { mongodbAdapter } from "@better-auth/mongo-adapter"
 // Every new user is always a "customer".
 // The client is not allowed to send a role.
 export const DEFAULT_ROLE = "customer" as const
+export const ALLOWED_ROLES = ["customer", "operator", "admin"] as const
 
 const mongoUrl = process.env.MONGO_DB_URI
 if (!mongoUrl) {

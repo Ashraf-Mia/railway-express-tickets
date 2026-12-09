@@ -1,8 +1,8 @@
 # Railway Ticket Booking System — Documentation Index
 
-**Document status:** Draft v0.4 (planning complete; scope locked for MVP; frontend design system added — no application features implemented)  
+**Document status:** Draft v0.6 (planning complete; scope locked for MVP; frontend design tokens finalized — Manrope/Inter with the green/gold palette; homepage built; frontend auth pages, session navbar and client route guards implemented, backend auth integration pending)  
 **Audience:** Project owner, implementation team, reviewers  
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-03
 
 > **Scope lock:** Per owner instruction, all unresolved ambiguities and advanced edge cases are **out of MVP scope** and are recorded in [15-deferred-backlog.md](15-deferred-backlog.md). They will be handled in a future version after a new approval.
 
