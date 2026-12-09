@@ -39,13 +39,16 @@ export function isStaffRole(role: Role): boolean {
 }
 
 export function roleLabel(role: Role): string {
-  if (role === "operator") return "Staff"
+  if (role === "operator") return "Operator"
   if (role === "admin") return "Admin"
   return "Customer"
 }
 
 export function dashboardPath(role: Role): string {
-  return isStaffRole(role) ? "/staff" : "/account/bookings"
+  // Everyone goes to the same dashboard page.
+  // The dashboard shows links based on role.
+  if (role) return "/dashboard"
+  return "/dashboard"
 }
 
 /** Only allow safe same-origin paths like /account/bookings. */
