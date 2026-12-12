@@ -22,12 +22,14 @@ const linksByRole: Record<Role, DashboardLink[]> = {
   ],
   operator: [
     { href: "/dashboard", label: "Overview" },
+    { href: "/dashboard/trains", label: "Trains" },
     { href: "/dashboard/check-tickets", label: "Check Tickets" },
     { href: "/dashboard/profile", label: "Profile" },
   ],
   admin: [
     { href: "/dashboard", label: "Overview" },
     { href: "/dashboard/manage-users", label: "Manage Users" },
+    { href: "/dashboard/trains", label: "Trains" },
     { href: "/dashboard/all-bookings", label: "All Bookings" },
     { href: "/dashboard/profile", label: "Profile" },
   ],
