@@ -1,4 +1,4 @@
-import { ObjectId } from "mongodb";
+﻿import { ObjectId } from "mongodb";
 import { db } from "../../config/db.ts";
 
 export interface TrainStop {
@@ -17,9 +17,9 @@ export interface Train {
   active: boolean;
   capacity: number;
   stops: TrainStop[];
+  createdBy: string;
   createdAt: Date;
   updatedAt: Date;
-  //   stationId?: string;
 }
 
 export const trainCollection = db.collection<Train>("trains");
